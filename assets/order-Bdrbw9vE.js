@@ -1,4 +1,4 @@
-import{A as e,D as t,N as n,O as r,P as i,b as a,d as o,j as s,k as c,l,n as u,t as d,u as f,w as p,x as m}from"./Icons-nEYuDltS.js";import{i as h,n as g,o as _,r as v}from"./Shop-DqyDmdZL.js";var y=i(),b=n(),x={title:`AI 직원 주문하기`,sub:`입금 후 주문 메일을 보내 주세요.
+import{A as e,D as t,N as n,O as r,P as i,b as a,d as o,j as s,k as c,l,n as u,t as d,u as f,w as p,x as m}from"./Icons-C_Q0Lgs-.js";import{i as h,n as g,o as _,r as v}from"./Shop-CDMqcVuP.js";var y=i(),b=n(),x={title:`AI 직원 주문하기`,sub:`입금 후 주문 메일을 보내 주세요.
 확인되면 메일로 파일을 보내 드려요.`,step1:`직원 고르기`,allLabel:`7명 전부 담기`,totalLabel:`결제할 금액`,pickHint:`한 명씩 눌러 담으세요. 여러 명도 돼요.`,emptyHint:`주문할 직원을 한 명 이상 골라 주세요.`,step2:`주문 정보 적기`,step3:`주문 전 확인하기`,nameLabel:`이름(입금자명)`,namePh:`홍길동`,nameHelp:`입금할 때도 같은 이름을 써 주세요.`,emailLabel:`파일 받을 이메일`,emailPh:`name@example.com`,emailHelp:`파일과 코스 페이지 링크를 이 주소로 보내 드려요.`,email2Label:`이메일 한 번 더 적기`,emailMismatch:`두 이메일 주소가 달라요. 다시 확인해 주세요.`,agree:{needs:`윈도우·맥 노트북이나 데스크톱이 필요해요.
 휴대폰과 태블릿에선 쓸 수 없어요.
 Claude Pro 이상 월 구독은 따로예요.
