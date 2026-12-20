@@ -1,1 +1,0 @@
-import{r as e,x as t}from"./rich-CXJYfHcn.js";import{t as n}from"./Nv-C-hbaOn9.js";var r=t(),i=e();r.createRoot(document.getElementById(`root`)).render(i.jsx(n,{}));
