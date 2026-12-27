@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://dohwa1.github.io/ddalkkak/sitemap.xml
